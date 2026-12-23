@@ -1,0 +1,44 @@
+(Uydurma bir proje, dosyanın neye benzediğini gör diye.)
+
+PROJE DEVRİ: KAHVE DÜKKANI SİTESİ
+
+1. SANA TALİMAT
+Bu projeye kullanıcı başka bir yapay zekayla başladı, sen devam edeceksin. Hepsini oku. 5. bölümdeki kurallar bağlayıcı. Çalışanı bozma, sıfırdan yazma. Görmediğin dosyayı tahmin etme, iste. Başlamadan önce projeyi, kalınan yeri, sıradaki işi ve en önemli 5 kuralı kendi cümlelerinle yaz. Kullanıcı onaylayınca başla.
+
+2. PROJE NE
+Mahallede tek şubesi olan bir kahve dükkanının tanıtım sitesi. Ziyaretçi menüyü görecek ve yol tarifi alacak. Sipariş alma yok, istenmiyor. Klasör: Masaüstü/kahve-site
+
+3. TAM KALDIĞIMIZ YER
+Son istek: "menüde fiyatlar telefonda alta kayıyor onu düzelt"
+- Biten: ana sayfa, menü sayfası, harita.
+- Yarım kalan: telefondaki fiyat kayması. Sebebi bulundu, düzeltilmedi. menu.css içinde .fiyat 120 piksele sabitlenmiş, dar ekrana sığmıyor.
+- Denenmemiş: site iPhone'da hiç açılmadı.
+
+4. BUNDAN SONRA NE YAPILACAK
+Kullanıcının istediği:
+- menu.css içinde .fiyat genişliğini kaldır, ürün adı esnesin, fiyat sağda tek satır kalsın. 360 piksel genişlikte "Karamelli soğuk kahve 145 TL" tek satıra sığmalı.
+Benim önerim:
+- Çalışma saatlerini sayfanın üstüne de koymak. Kullanıcıya sorulmadı.
+
+5. KURALLAR VE ZEVK
+- "Yazılar büyük olsun, müşterilerin yarısı yaşlı." En küçük yazı 18 piksel.
+- Kahverengi yok. Sebebi: "bütün kahveciler kahverengi." Zemin beyaz, vurgu koyu yeşil #1f4d3a.
+- Sevdiği: menünün eski lokanta tabelası gibi durması.
+- Sevmediği: kayan resimler. Denendi, "kimse beklemez" dedi. Bir daha önerme.
+- Kısa ve terimsiz anlat.
+
+6. BAŞTAN SONA NE YAPTIK
+- Önce tek sayfa istendi, yapıldı. Menü uzayınca kullanıcı ayrı sayfa istedi, menu.html açıldı.
+- Ana sayfaya kayan üç fotoğraf kondu, beğenilmedi, yerine tek büyük dükkan fotoğrafı geldi.
+- Harita resim olarak kondu, tıklayınca yol tarifi açılıyor. Canlı harita sayfayı yavaşlattığı için vazgeçildi.
+
+8. DOSYALAR
+- index.html: ana sayfa
+- menu.html ve menu.css: menü. Ürünler menu.html içinde elle yazılı.
+- img/dukkan.jpg: ana fotoğraf, kullanıcının kendi çektiği, değiştirme.
+
+11. HATALAR VE ÇÖZÜMLERİ
+- Türkçe harfler bozuk çıkıyordu. Sayfaların başına charset utf-8 eklendi, silme.
+
+12. YÜKLENECEK DOSYALAR
+menu.html, menu.css
